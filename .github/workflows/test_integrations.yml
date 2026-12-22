@@ -14,7 +14,7 @@ jobs:
   # 1. LangChain / LangGraph Tests
   # ===========================================================================
   langchain:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -58,7 +58,7 @@ jobs:
   # 2. CrewAI Tests
   # ===========================================================================
   crewai:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -100,7 +100,7 @@ jobs:
   # 3. Pydantic AI Tests
   # ===========================================================================
   pydantic-ai:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -138,7 +138,7 @@ jobs:
   # 4. LlamaIndex Tests
   # ===========================================================================
   llama-index:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -176,7 +176,7 @@ jobs:
   # 5. OpenAI Agents Tests
   # ===========================================================================
   openai-agents:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -214,7 +214,7 @@ jobs:
   # 5. OpenAI Tests
   # ===========================================================================
   openai:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -252,7 +252,7 @@ jobs:
   # 6. AgentCore Tests
   # ===========================================================================
   agentcore:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -295,7 +295,7 @@ jobs:
   # 7. Strands Tests
   # ===========================================================================
   strands:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
