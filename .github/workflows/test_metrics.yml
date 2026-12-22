@@ -7,7 +7,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     env:
       # Expose once at job level because forked PRs can't use secrets.* in `if:` conditions.
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
